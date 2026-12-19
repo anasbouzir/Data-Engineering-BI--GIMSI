@@ -1,0 +1,14 @@
+
+# Data processing
+pandas
+numpy
+pyspark
+
+# Elasticsearch
+elasticsearch
+
+# ClickHouse
+clickhouse-connect
+
+# Environment configuration
+python-dotenv
