@@ -83,3 +83,12 @@ powerbi/
 This project demonstrates the implementation of an end-to-end Data Engineering and Business Intelligence solution, combining data pipeline development, analytical storage, KPI design, and business-oriented reporting.
 
 It illustrates how raw application testing data can be transformed into structured information to support performance monitoring and decision-making.
+## 9. Project Status & Reproducibility
+
+This project was developed using Elastic Cloud, Databricks, ClickHouse, and Power BI.
+
+The original implementation and data processing workflows were completed during the available cloud trial periods.
+
+The Elastic Cloud and ClickHouse trial environments have since expired. Consequently, the original cloud connections are no longer active.
+
+However, the project documentation, implementation files, architecture, and dashboard screenshots are retained to demonstrate the complete solution and its technical workflow.
